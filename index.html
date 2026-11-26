@@ -7,6 +7,14 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#eef4fc">
+  <link rel="canonical" href="https://www.nexussimulations.org/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nexus Simulations">
+  <meta property="og:title" content="Nexus Simulations - A220 for X-Plane 12">
+  <meta property="og:description" content="A freeware, mid-high fidelity Airbus A220 for X-Plane 12. In development at Nexus Simulations.">
+  <meta property="og:url" content="https://www.nexussimulations.org/">
+  <meta property="og:image" content="https://www.nexussimulations.org/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
   <title>Nexus Simulations - A220 for X-Plane 12</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,32 +35,28 @@
     </div>
   </header>
   <main id="main" tabindex="-1">
-    <section id="aircraft" class="hero" aria-labelledby="aircraft-title">
-      <svg class="hero-art" viewBox="546 421 165 205" aria-hidden="true" focusable="false"><defs><linearGradient id="ha" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5db0ff"/><stop offset="1" stop-color="#036bfc"/></linearGradient></defs><g fill="url(#ha)"><path d="M548 423C583 424 616 446 616 478L616 570C580 556 548 535 548 505Z"/><path d="M548 423C583 424 616 446 616 478L616 570C580 556 548 535 548 505Z" transform="translate(1256.5 1047.5) rotate(180)"/></g></svg>
-        <div class="wrap">
+    <div class="wrap bento">
+      <section id="aircraft" class="tile t-hero" aria-labelledby="aircraft-title">
+        <p class="sim">X-Plane 12</p>
         <h1 id="aircraft-title"><span class="ln"><span>Airbus</span></span> <span class="ln"><span>A220</span></span></h1>
-        <div class="hero-row">
-          <div class="intro">
-            <p class="sim">X-Plane 12</p>
-            <p class="lead">We are developing a mid-high fidelity Airbus A220 for X-Plane 12.</p>
-            <p class="availability">Freeware · In development</p>
-            <div class="actions">
-              <a class="btn btn-primary" href="development.html">Read development news</a>
-              <a class="btn btn-quiet" href="#contact">Get in touch</a>
-              <a class="btn btn-quiet" href="https://discord.gg/hv9fDUbbdx" target="_blank" rel="noopener noreferrer">Join our Discord</a>
-            </div>
-          </div>
-          <dl class="facts">
-            <div><dt>Simulator</dt><dd>X-Plane 12</dd></div>
-            <div><dt>Price</dt><dd>Freeware</dd></div>
-            <div class="status"><dt>Status</dt><dd>In development</dd></div>
-          </dl>
+        <p class="lead">We are developing a mid-high fidelity Airbus A220 for X-Plane 12.</p>
+        <p class="availability">Freeware · In development</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="development.html">Read development news</a>
+          <a class="btn btn-quiet" href="#contact">Get in touch</a>
+          <a class="btn btn-quiet" href="https://discord.gg/hv9fDUbbdx" target="_blank" rel="noopener noreferrer">Join our Discord</a>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="faq" class="faq" aria-labelledby="faq-title">
-      <div class="wrap grid">
+      <div class="tile t-brand" aria-hidden="true">
+        <svg viewBox="546 421 165 205" focusable="false"><defs><linearGradient id="bm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfe4ff"/></linearGradient></defs><g fill="url(#bm)"><path d="M548 423C583 424 616 446 616 478L616 570C580 556 548 535 548 505Z"/><path d="M548 423C583 424 616 446 616 478L616 570C580 556 548 535 548 505Z" transform="translate(1256.5 1047.5) rotate(180)"/></g></svg>
+      </div>
+
+      <dl class="tile t-fact"><dt>Simulator</dt><dd>X-Plane 12</dd></dl>
+      <dl class="tile t-fact"><dt>Price</dt><dd>Freeware</dd></dl>
+      <dl class="tile t-fact status"><dt>Status</dt><dd>In development</dd></dl>
+
+      <section id="faq" class="tile t-faq" aria-labelledby="faq-title">
         <h2 id="faq-title">Frequently asked questions</h2>
         <div class="answers">
           <details id="simulator" name="faq" open>
@@ -84,19 +88,28 @@
             <p>Join our Discord server or email <a href="mailto:contact@nexussimulations.org">contact@nexussimulations.org</a>.</p>
           </details>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="contact" class="contact" aria-labelledby="contact-title">
-      <div class="wrap"><div class="panel grid">
+      <a class="tile t-news" href="development.html">
+        <h2>Development news</h2>
+        <p>This update will primarily cover the FMS.</p>
+        <span class="more">Read development news</span>
+      </a>
+
+      <a class="tile t-discord" href="https://discord.gg/hv9fDUbbdx" target="_blank" rel="noopener noreferrer">
+        <h2>Join our Discord</h2>
+        <p>https://discord.gg/hv9fDUbbdx</p>
+        <span class="more">Join our Discord</span>
+      </a>
+
+      <section id="contact" class="tile t-contact" aria-labelledby="contact-title">
         <h2 id="contact-title">Contact us</h2>
         <p class="lead">Have a question or feedback about the A220? Get in Touch with the Nexus Simulations Team.</p>
-        <a class="btn btn-quiet discord" href="https://discord.gg/hv9fDUbbdx" target="_blank" rel="noopener noreferrer">Join our Discord</a>
         <a class="email-link" href="mailto:contact@nexussimulations.org"><span>contact@nexussimulations.org</span></a>
         <div class="mail-actions"><button type="button" class="btn btn-quiet copy-mail" data-copy="contact@nexussimulations.org">Copy email address</button><span class="copy-status" role="status" aria-live="polite"></span></div>
         <p class="note">Select the address to open your email app, or copy it to use in any mail service.</p>
-      </div></div>
-    </section>
+      </section>
+    </div>
   </main>
   <footer>
     <div class="wrap foot"><span>Nexus Simulations</span><nav class="legal-links" aria-label="Legal"><a href="terms.html">Terms of Use</a><a href="privacy.html">Privacy Policy</a><a href="imprint.html">Imprint</a></nav><a class="back" href="#aircraft">Back to aircraft</a></div>
